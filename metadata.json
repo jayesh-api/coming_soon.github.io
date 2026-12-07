@@ -1,0 +1,8 @@
+{
+  "name": "DevYantra — Coming Soon",
+  "description": "Every great idea starts as noise in someone's head. DevYantra is the community machine turning ideas into shipped reality for developers, students, and builders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
