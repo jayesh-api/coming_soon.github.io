@@ -77,21 +77,51 @@ export default function App() {
             </h1>
 
             {/* 3 creative lines */}
-            <div className="mt-6 space-y-2.5 text-lg md:text-[1.2rem] text-[#5B4B8A] leading-[1.55] max-w-[46ch]">
+            <div className="mt-6 space-y-2.5 text-lg md:text-[1.2rem] text-[#5B4B8A] leading-[1.55] max-w-[48ch]">
               <p>
                 Every great idea starts as <span className="font-bold text-[#EE4A7A]">noise</span>—late-night
                 sketches, open tabs, and restless curiosity.
               </p>
               <p>
-                We are tuning the gears for developers and students to build side by side.
+                We are tuning the gears for{' '}
+                <span className="font-semibold text-[#14123A]">developers</span>,{' '}
+                <span className="font-semibold text-[#14123A]">students</span>, and{' '}
+                <span className="font-semibold text-[#14123A]">companies</span> to build and host side by side.
               </p>
               <p className="font-semibold text-[#14123A]">
                 Stay close. The machine wakes up soon.
               </p>
             </div>
 
+            {/* Audience shape trio (Section 7) */}
+            <div className="mt-6 flex flex-wrap items-center gap-5 text-sm font-semibold text-[#14123A]">
+              <span className="inline-flex items-center gap-2">
+                <span className="w-4 h-4 rounded-[28%] bg-[#4D8DFF] shrink-0" aria-hidden="true" />
+                <span>Developers</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <svg viewBox="0 0 24 24" className="w-4 h-4 shrink-0" aria-hidden="true">
+                  <polygon
+                    points="12,3 22,21 2,21"
+                    fill="#3FDC96"
+                    stroke="#3FDC96"
+                    strokeWidth="3"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+                <span>Students</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span
+                  className="w-4 h-4 bg-[#FFC53D] rounded-tl-[2px] rounded-tr-[100%] rounded-br-[2px] rounded-bl-[2px] shrink-0"
+                  aria-hidden="true"
+                />
+                <span>Companies</span>
+              </span>
+            </div>
+
             {/* Small playful doodles under the copy */}
-            <div className="mt-8 flex flex-wrap items-center gap-5">
+            <div className="mt-7 flex flex-wrap items-center gap-5">
               <KeycapsSvg className="w-44 h-auto" />
               <CommitGraphSvg className="w-40 h-auto hidden sm:block" />
             </div>
